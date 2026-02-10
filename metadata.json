@@ -1,0 +1,7 @@
+{
+  "name": "AIparameter Pro_Max_e_scanstd 2",
+  "description": "High-precision HMI data extraction using Gemini Vision with spatial anchoring prompts for industrial laminator machines.\nAIparameter ver 3c_1_Pro_Max_d_forIOS + Lock function + Scan Standard ",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
